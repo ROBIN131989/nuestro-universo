@@ -1,0 +1,117 @@
+/* ===== galeria.css: lo nuevo (ramos de flores, videollamadas y visor) ===== */
+/* Va DESPUES de style.css en index.html y usa sus mismos colores. */
+
+.sub{font-size:.95rem;opacity:.8;max-width:24rem}
+
+/* Planetita de cada ramo (dibujada con CSS) */
+.planetita{
+  width:4.6rem;height:4.6rem;border-radius:50%;
+  margin:.2rem 0 .4rem;
+  box-shadow:inset -.5rem -.5rem 0 rgba(0,0,0,.12),0 6px 14px rgba(80,55,25,.3);
+}
+.planetita.p-girasol{background:radial-gradient(circle at 32% 30%,#fbe38a,#e0a52e 70%)}
+.planetita.p-rosa{background:radial-gradient(circle at 32% 30%,#e67b84,#a82f3c 70%)}
+
+/* Fotos: dos columnas, sin recortar, como fotos pegadas en un album */
+.galeria{
+  width:100%;max-width:26rem;
+  columns:2;column-gap:.8rem;
+  margin-top:.6rem;
+}
+.galeria .foto{
+  break-inside:avoid;
+  margin:0 0 .8rem;
+}
+.galeria .foto.grande{column-span:all}
+.abrir{
+  display:block;width:100%;
+  padding:.4rem;
+  background:#fffaf0;
+  border:0;border-radius:3px;
+  box-shadow:0 5px 14px rgba(60,40,20,.3);
+  cursor:pointer;
+  transform:rotate(-1deg);
+}
+.galeria .foto:nth-child(even) .abrir{transform:rotate(1deg)}
+.abrir img{display:block;width:100%;height:auto;border-radius:2px}
+.abrir:active{transform:scale(.98)}
+.mas[hidden]{display:none}
+.mas{margin-top:0}
+.ver-mas{margin-top:.4rem}
+
+/* Tarjeta que venia con las flores */
+.tarjeta,.respuesta{
+  width:100%;max-width:26rem;
+  background:var(--papel);color:#3a2e25;
+  border-radius:3px;
+  box-shadow:0 8px 20px rgba(60,40,20,.28);
+  padding:1.3rem 1.3rem 1.2rem;
+  text-align:left;
+}
+.tarjeta{transform:rotate(-.8deg);border-top:5px solid var(--rosa)}
+.tarjeta p{font-style:italic;line-height:1.55}
+.tarjeta p+p{margin-top:.7rem}
+.firma{text-align:right;opacity:.85}
+.rotulo{
+  font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;
+  opacity:.65;margin:0 0 .6rem;
+}
+
+/* Lo que Marc le escribio */
+.respuesta{
+  font-family:"Caveat",cursive;font-size:1.4rem;line-height:1.3;
+  transform:rotate(.6deg);
+  overflow-wrap:anywhere;
+}
+.respuesta .rotulo{font-family:"Lora",Georgia,serif}
+.respuesta p+p{margin-top:.8rem}
+.respuesta .titulo{font-size:1.65rem;font-weight:700;line-height:1.15}
+
+/* Videollamadas: tira que se desliza de lado, con el espacio reservado de antemano */
+.tira{
+  display:flex;gap:.9rem;
+  width:calc(100% + 2.5rem);
+  padding:.8rem 1.25rem 1.4rem;
+  overflow-x:auto;
+  overscroll-behavior-x:contain;
+  scroll-snap-type:x proximity;
+  -webkit-overflow-scrolling:touch;
+}
+.tira .abrir{
+  flex:none;width:auto;
+  scroll-snap-align:center;
+}
+.tira .abrir img{
+  height:min(58vh,28rem);height:min(58svh,28rem);
+  width:auto;max-width:78vw;
+}
+
+/* Visor de fotos en pantalla completa */
+#visor{
+  position:fixed;inset:0;z-index:20;
+  background:rgba(22,15,9,.93);
+  display:flex;align-items:center;justify-content:center;
+  overscroll-behavior:contain;
+}
+#visor[hidden]{display:none}
+.v-img{
+  max-width:100%;max-height:82vh;max-height:82svh;
+  width:auto;height:auto;object-fit:contain;
+  padding:0 .25rem;
+}
+#visor button{
+  position:absolute;
+  width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid rgba(255,250,240,.5);
+  background:rgba(40,28,18,.65);color:#fff8ec;
+  display:flex;align-items:center;justify-content:center;
+  padding:0;cursor:pointer;
+}
+#visor button svg{width:1.4rem;height:1.4rem;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.v-cerrar{top:max(.75rem,env(safe-area-inset-top));right:.75rem}
+.v-ant{left:.5rem;top:50%;margin-top:-1.4rem}
+.v-sig{right:.5rem;top:50%;margin-top:-1.4rem}
+.v-cuenta{
+  position:absolute;bottom:max(1rem,env(safe-area-inset-bottom));left:0;right:0;
+  margin:0 auto;text-align:center;color:#fff8ec;font-size:.9rem;opacity:.85;
+}
