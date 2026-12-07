@@ -1,4 +1,5 @@
 // ===== extras.js: candado, contadores de días, índice, pozos guardados y botón de respuesta =====
+//// ===== extras.js: candado, contadores de días, índice, pozos guardados y botón de respuesta =====
 // Va DESPUES de videos.js en index.html.
 
 // ----------------------------------------------------------------
@@ -15,57 +16,6 @@ const FECHA_NOVIOS = [2026, 9, 7];
 (function () {
   const entrar = document.getElementById("entrar");
   const contenido = document.getElementById("contenido");
-
-  // ===== 1. Candado: "¿Qué día empezó todo?" =====
-  const candado = document.getElementById("candado");
-  const respuesta = document.getElementById("respuesta");
-  const errorCandado = document.getElementById("error-candado");
-  const botonPista = document.getElementById("pista-candado");
-  let desbloqueado = false;
-  let fallos = 0;
-
-  function esFecha(texto) {
-    const t = texto.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
-    const hay20 = /(^|\D)20(\D|$)/.test(t);
-    const julio = /jul/.test(t) || /(^|\D)0?7(\D|$)/.test(t);
-    return hay20 && julio;
-  }
-
-  if (entrar && candado) {
-    // Se escucha en la portada (fase de captura): corre antes que script.js y detiene el clic hasta desbloquear
-    document.getElementById("portada").addEventListener(
-      "click",
-      (e) => {
-        if (desbloqueado || !e.target.closest("#entrar")) return;
-        e.stopPropagation();
-        entrar.hidden = true;
-        candado.hidden = false;
-        respuesta.focus();
-      },
-      true
-    );
-
-    botonPista.addEventListener("click", () => {
-      errorCandado.textContent = "Pista: fue en verano, y te escribí a las 7:44 p. m.";
-    });
-
-    candado.addEventListener("submit", (e) => {
-      e.preventDefault();
-      if (esFecha(respuesta.value)) {
-        desbloqueado = true;
-        candado.hidden = true;
-        entrar.hidden = false;
-        entrar.click(); // ahora sí abre el libro y arranca la música
-      } else {
-        fallos++;
-        errorCandado.textContent =
-          fallos >= 3
-            ? "Casi. Es el día 20, y el mes empieza con J."
-            : "Mmm, no es esa. Piénsalo con el corazón.";
-        respuesta.select();
-      }
-    });
-  }
 
   // ===== 2. Contadores de días =====
   function diasDesde(f) {
