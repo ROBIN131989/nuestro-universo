@@ -11,6 +11,7 @@
 <link rel="stylesheet" href="galeria.css">
 <link rel="stylesheet" href="cartas.css">
 <link rel="stylesheet" href="canciones.css">
+<link rel="stylesheet" href="videos.css">
 </head>
 <body>
 
@@ -366,6 +367,26 @@
     <div class="canciones" data-carpeta="musica/canciones/para-ti-" data-total="10"></div>
   </section>
 
+  <!-- CAPÍTULO XV: LA SALA DE CINE -->
+  <section class="pantalla" data-fase="noche">
+    <p class="cap">Capítulo XV</p>
+    <h2>Nuestro cine bajo las estrellas</h2>
+    <p class="mano mensaje-canciones">También hay canciones que se ven. Escogí estas para ti.</p>
+    <div class="cine">
+      <div class="pantalla-cine"><video id="video-cine" controls playsinline preload="none" aria-label="Video de una canción"></video></div>
+      <div class="mini-tira" role="group" aria-label="Elige un video">
+        <button class="mini" data-n="1" data-src="videos/video-01.mp4" data-poster="videos/video-01.jpg" aria-label="Ver el video 1"><img src="videos/mini-01.jpg" alt="" loading="lazy" width="260" height="146"></button>
+        <button class="mini" data-n="2" data-src="videos/video-02.mp4" data-poster="videos/video-02.jpg" aria-label="Ver el video 2"><img src="videos/mini-02.jpg" alt="" loading="lazy" width="260" height="146"></button>
+        <button class="mini" data-n="3" data-src="videos/video-03.mp4" data-poster="videos/video-03.jpg" aria-label="Ver el video 3"><img src="videos/mini-03.jpg" alt="" loading="lazy" width="260" height="146"></button>
+        <button class="mini" data-n="4" data-src="videos/video-04.mp4" data-poster="videos/video-04.jpg" aria-label="Ver el video 4"><img src="videos/mini-04.jpg" alt="" loading="lazy" width="260" height="146"></button>
+        <button class="mini" data-n="5" data-src="videos/video-05.mp4" data-poster="videos/video-05.jpg" aria-label="Ver el video 5"><img src="videos/mini-05.jpg" alt="" loading="lazy" width="260" height="146"></button>
+        <button class="mini" data-n="6" data-src="videos/video-06.mp4" data-poster="videos/video-06.jpg" aria-label="Ver el video 6"><img src="videos/mini-06.jpg" alt="" loading="lazy" width="260" height="146"></button>
+        <button class="mini" data-n="7" data-src="videos/video-07.mp4" data-poster="videos/video-07.jpg" aria-label="Ver el video 7"><img src="videos/mini-07.jpg" alt="" loading="lazy" width="260" height="146"></button>
+      </div>
+    </div>
+    <p class="pista">Toca la pantalla para verlo, o elige otro abajo. La música de fondo se pausa mientras ves un video.</p>
+  </section>
+
   <!-- FRASES PARA TI -->
   <section class="pantalla" data-fase="noche">
     <p class="frase">Eres la forma más bonita que ha tenido la vida de enseñarme que vale la pena arriesgarme a amar.</p>
@@ -373,9 +394,9 @@
     <p class="autor">Mario Benedetti</p>
   </section>
 
-  <!-- CAPÍTULO XII: EL CORDERO -->
+  <!-- CAPÍTULO XVI: EL CORDERO -->
   <section class="pantalla" data-fase="noche">
-    <p class="cap">Capítulo XV</p>
+    <p class="cap">Capítulo XVI</p>
     <h2>“Por favor... dibújame un cordero”</h2>
     <p>Henry, me encanta cómo dibujas. Si algún día quieres, dibújame algo y mándamelo. Lo guardaré junto a las flores amarillas.</p>
   </section>
@@ -400,5 +421,6 @@
 <script src="galeria.js"></script>
 <script src="cartas.js"></script>
 <script src="canciones.js"></script>
+<script src="videos.js"></script>
 </body>
 </html>
