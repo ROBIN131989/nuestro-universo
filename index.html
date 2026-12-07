@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="galeria.css">
 </head>
 <body>
 
@@ -51,7 +52,7 @@
 <main id="contenido" hidden>
 
   <!-- DEDICATORIA -->
-  <section class="pantalla" id="inicio">
+  <section class="pantalla" id="inicio" data-fase="dia">
     <p class="mano grande">A Henry,<br>cuando era niño...<br>y ahora mi persona favorita.</p>
     <p class="frase">“Todas las personas mayores fueron niños alguna vez...”</p>
     <p>Pero esta historia es solamente nuestra.</p>
@@ -59,7 +60,7 @@
   </section>
 
   <!-- CAPÍTULO I -->
-  <section class="pantalla">
+  <section class="pantalla" data-fase="dia">
     <button class="pozo" data-n="0" style="right:8%;bottom:16%" aria-label="Un pozo escondido"><svg class="corazon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.3-9.1C1.1 8.6 3 5 6.4 5c2 0 3.3 1 5.6 3.4C14.3 6 15.6 5 17.6 5 21 5 22.9 8.6 21.3 11.9 19 16.4 12 21 12 21z"/></svg></button>
     <p class="cap">Capítulo I</p>
     <h2>Henry Jesús, alias amor de mi vida, todo empezó un 20 de julio</h2>
@@ -69,7 +70,7 @@
   </section>
 
   <!-- CAPÍTULO II -->
-  <section class="pantalla">
+  <section class="pantalla" data-fase="dia">
     <p class="cap">Capítulo II</p>
     <h2>Tus dibujos</h2>
     <p>Recuerdo ese día domingo viéndote dibujar y ver los resultados. Fue increíble ver lo talentoso que eres: tus dibujos son increíbles, eres maravilloso, amor. Ese día me encantó estar contigo, verte dibujar.</p>
@@ -84,7 +85,7 @@
   </section>
 
   <!-- CAPÍTULO III -->
-  <section class="pantalla">
+  <section class="pantalla" data-fase="tarde">
     <button class="pozo" data-n="1" style="left:6%;top:12%" aria-label="Un pozo escondido"><svg class="corazon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.3-9.1C1.1 8.6 3 5 6.4 5c2 0 3.3 1 5.6 3.4C14.3 6 15.6 5 17.6 5 21 5 22.9 8.6 21.3 11.9 19 16.4 12 21 12 21z"/></svg></button>
     <p class="cap">Capítulo III</p>
     <h2>Acá unas fotos de MI PERSONA FAVORITA</h2>
@@ -108,8 +109,8 @@
     </div>
   </section>
 
-  <!-- CAPÍTULO IV -->
-  <section class="pantalla">
+  <!-- CAPÍTULO IV: EL PRIMER RAMO -->
+  <section class="pantalla" data-fase="tarde">
     <p class="cap">Capítulo IV</p>
     <h2>El día de las flores amarillas</h2>
     <p>El 21 de septiembre llegó un repartidor y yo no sabía nada. Eran flores amarillas, unos chocolates y una nota tuya. Lloré de felicidad. Fue el mejor regalo que me has dado, Henry.</p>
@@ -127,10 +128,109 @@
     </figure>
   </section>
 
-  <!-- CAPÍTULO V: EL PLANETA -->
-  <section class="pantalla">
-    <button class="pozo" data-n="2" style="right:7%;top:14%" aria-label="Un pozo escondido"><svg class="corazon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.3-9.1C1.1 8.6 3 5 6.4 5c2 0 3.3 1 5.6 3.4C14.3 6 15.6 5 17.6 5 21 5 22.9 8.6 21.3 11.9 19 16.4 12 21 12 21z"/></svg></button>
+  <!-- CAPÍTULO V: EL SEGUNDO RAMO -->
+  <section class="pantalla" data-fase="tarde">
     <p class="cap">Capítulo V</p>
+    <h2>El segundo ramo</h2>
+    <div class="planetita p-girasol" aria-hidden="true"></div>
+    <p class="sub">El planeta de los girasoles, las rosas rojas y un carrito Hot Wheels.</p>
+    <div class="galeria">
+    <figure class="foto grande"><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-collage.jpg" width="562" height="1000" alt="Collage de fotos del ramo" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-01.jpg" width="749" height="1000" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-02.jpg" width="750" height="1000" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-03.jpg" width="1000" height="750" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-04.jpg" width="749" height="1000" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-05.jpg" width="638" height="1000" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-06.jpg" width="920" height="1000" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    </div>
+    <div class="galeria mas" id="mas-r2" hidden>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-07.jpg" width="749" height="1000" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-08.jpg" width="1000" height="750" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-09.jpg" width="1000" height="750" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-10.jpg" width="1000" height="750" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-11.jpg" width="1000" height="750" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-12.jpg" width="749" height="1000" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-13.jpg" width="749" height="1000" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r2" aria-label="Ver foto grande"><img src="IMG/ramos/r2-14.jpg" width="749" height="1000" alt="Henry con el ramo de girasoles y rosas rojas" loading="lazy" decoding="async"></button></figure>
+    </div>
+    <button class="boton ver-mas" data-mas="mas-r2" data-total="8" aria-expanded="false">Ver más fotos (8)</button>
+    <div class="tarjeta">
+      <p class="rotulo">La tarjeta que venía en el ramo</p>
+      <p>Recibe esto en símbolo de mi amor, en colores diversos como la fuerza de nuestra amistad, amor y confidencialidad, para que el tiempo ni la distancia no nos separe. Te amo.</p>
+      <p>Gracias por ser parte de mi vida.</p>
+      <p class="firma">Atte: the little prince</p>
+    </div>
+    <div class="respuesta">
+      <p class="rotulo">Lo que te escribí</p>
+      <p class="titulo">“Hay detalles que no se olvidan, y los tuyos son mi favorito.”</p>
+      <p>El día lunes por la tarde, recibí un regalo, uno de sus muchos maravillosos detalles, y no fueron solo las flores (que me encantan), fue el detalle, el gesto, y ese mensaje tan bello que las acompañaba. Me hace sentir el hombre más afortunado del mundo.</p>
+      <p>Hoy quiero decirle que estoy tan agradecido de haberlo conocido. Gracias por mejorar mis días, por todo lo bonito que me ha traído, por traerme amor con tanta ternura, por esos detalles tan encantadores que tiene conmigo. Gracias por cada momento, porque a su lado aprendo cosas nuevas cada día.</p>
+      <p>Gracias por ser diferente a los demás, por ponerle amor y sentimiento a todo lo que hace por mí. Estoy orgulloso de él, de cómo me trata, de cómo me ama.</p>
+      <p>Te amo. Gracias por existir, por elegirme y por llenar mis días de detalles como el de ayer. Eres mi persona favorita y quiero seguir construyendo momentos hermosos a tu lado. Mi corazón es tuyo, hoy y siempre.</p>
+    </div>
+  </section>
+
+  <!-- CAPÍTULO VI: EL TERCER RAMO -->
+  <section class="pantalla" data-fase="atardecer">
+    <p class="cap">Capítulo VI</p>
+    <h2>El tercer ramo</h2>
+    <div class="planetita p-rosa" aria-hidden="true"></div>
+    <p class="sub">El planeta de las rosas rojas, con un espejo que dice que eres más lindo que una estrella y un pastel de chocolate.</p>
+    <div class="galeria">
+    <figure class="foto grande"><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-collage.jpg" width="676" height="1000" alt="Collage de fotos del ramo" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-01.jpg" width="750" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-02.jpg" width="750" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-03.jpg" width="1000" height="750" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-04.jpg" width="749" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-05.jpg" width="750" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-pastel.jpg" width="1000" height="995" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    </div>
+    <div class="galeria mas" id="mas-r3" hidden>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-06.jpg" width="749" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-07.jpg" width="1000" height="750" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-08.jpg" width="708" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-09.jpg" width="749" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-10.jpg" width="750" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-11.jpg" width="708" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-12.jpg" width="1000" height="750" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-13.jpg" width="749" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-14.jpg" width="750" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    <figure class="foto "><button class="abrir" data-grupo="r3" aria-label="Ver foto grande"><img src="IMG/ramos/r3-15.jpg" width="749" height="1000" alt="Henry con el ramo de rosas rojas" loading="lazy" decoding="async"></button></figure>
+    </div>
+    <button class="boton ver-mas" data-mas="mas-r3" data-total="10" aria-expanded="false">Ver más fotos (10)</button>
+    <div class="tarjeta">
+      <p class="rotulo">La tarjeta que venía en el ramo</p>
+      <p>No necesita ser día del hombre, ni tu cumpleaños ni una fecha memorable. Todos los días de mi vida te amaré bonito.</p>
+      <p class="firma">Con cariño, Henry</p>
+    </div>
+    <div class="respuesta">
+      <p class="rotulo">Lo que te escribí</p>
+      <p>Hoy me tomaron por sorpresa estos hermosos detalles y no pude evitar sonreír. Quiero agradecerte, mi amor, no solo por las flores (que de verdad me encantan y me fascinan), sino por el corazón tan bonito con el que me las diste. Gracias por tener siempre esos gestos que me alegran el alma, por consentirme y por recordarme lo afortunado que soy de tenerte a mi lado.</p>
+      <p>Gracias por cada detalle, por cada mensaje y por cada momento. Te agradezco infinitamente por existir y por elegirme todos los días. Te amo con todo mi corazón. Eres mi persona favorita.</p>
+    </div>
+  </section>
+
+  <!-- CAPÍTULO VII: LAS VIDEOLLAMADAS -->
+  <section class="pantalla" data-fase="atardecer">
+    <p class="cap">Capítulo VII</p>
+    <h2>Así nos vemos cuando no podemos vernos</h2>
+    <p class="sub">Nuestras videollamadas, hasta que llegue el día de abrazarnos.</p>
+    <p class="desliza"><svg class="icono ancho" viewBox="0 0 48 24" aria-hidden="true"><path d="M5 13 Q24 5 43 13"/><path d="M11 7l-6 6 7 4"/><path d="M37 7l6 6-7 4"/></svg> Desliza y toca una para verla grande</p>
+    <div class="tira">
+      <button class="abrir" data-grupo="llam" aria-label="Ver captura grande"><img src="IMG/ramos/llamada-1.jpg" width="508" height="1100" alt="Captura de una videollamada" loading="lazy" decoding="async"></button>
+      <button class="abrir" data-grupo="llam" aria-label="Ver captura grande"><img src="IMG/ramos/llamada-2.jpg" width="508" height="1100" alt="Captura de una videollamada" loading="lazy" decoding="async"></button>
+      <button class="abrir" data-grupo="llam" aria-label="Ver captura grande"><img src="IMG/ramos/llamada-3.jpg" width="508" height="1100" alt="Captura de una videollamada" loading="lazy" decoding="async"></button>
+      <button class="abrir" data-grupo="llam" aria-label="Ver captura grande"><img src="IMG/ramos/llamada-4.jpg" width="508" height="1100" alt="Captura de una videollamada" loading="lazy" decoding="async"></button>
+      <button class="abrir" data-grupo="llam" aria-label="Ver captura grande"><img src="IMG/ramos/llamada-5.jpg" width="508" height="1100" alt="Captura de una videollamada" loading="lazy" decoding="async"></button>
+      <button class="abrir" data-grupo="llam" aria-label="Ver captura grande"><img src="IMG/ramos/llamada-6.jpg" width="508" height="1100" alt="Captura de una videollamada" loading="lazy" decoding="async"></button>
+      <button class="abrir" data-grupo="llam" aria-label="Ver captura grande"><img src="IMG/ramos/llamada-7.jpg" width="508" height="1100" alt="Captura de una videollamada" loading="lazy" decoding="async"></button>
+    </div>
+  </section>
+
+  <!-- CAPÍTULO VIII: EL PLANETA -->
+  <section class="pantalla" data-fase="atardecer">
+    <button class="pozo" data-n="2" style="right:7%;top:14%" aria-label="Un pozo escondido"><svg class="corazon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.3-9.1C1.1 8.6 3 5 6.4 5c2 0 3.3 1 5.6 3.4C14.3 6 15.6 5 17.6 5 21 5 22.9 8.6 21.3 11.9 19 16.4 12 21 12 21z"/></svg></button>
+    <p class="cap">Capítulo VIII</p>
     <h2>Nuestro pequeño planeta</h2>
     <p>Toca la rosa, el volcán o la silla.</p>
     <svg class="planeta" viewBox="0 0 300 190" role="group" aria-label="Nuestro planeta">
@@ -142,18 +242,18 @@
     <p id="frase-planeta" class="frase" aria-live="polite"></p>
   </section>
 
-  <!-- CAPÍTULO VI: EL ZORRO -->
-  <section class="pantalla">
-    <p class="cap">Capítulo VI</p>
+  <!-- CAPÍTULO IX: EL ZORRO -->
+  <section class="pantalla" data-fase="atardecer">
+    <p class="cap">Capítulo IX</p>
     <h2>El zorro tenía razón</h2>
     <div id="dialogo" class="dialogo" aria-live="polite"></div>
     <button id="seguir" class="boton">Continuar</button>
   </section>
 
-  <!-- CAPÍTULO VII: LOS ATARDECERES -->
-  <section class="pantalla" id="atardeceres">
+  <!-- CAPÍTULO X: LOS ATARDECERES -->
+  <section class="pantalla" id="atardeceres" data-fase="atardecer">
     <button class="pozo" data-n="3" style="left:7%;bottom:12%" aria-label="Un pozo escondido"><svg class="corazon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.3-9.1C1.1 8.6 3 5 6.4 5c2 0 3.3 1 5.6 3.4C14.3 6 15.6 5 17.6 5 21 5 22.9 8.6 21.3 11.9 19 16.4 12 21 12 21z"/></svg></button>
-    <p class="cap">Capítulo VII</p>
+    <p class="cap">Capítulo X</p>
     <h2>Cuarenta y cuatro atardeceres</h2>
     <p class="frase">“Cuando uno está muy triste, le gustan las puestas de sol.”</p>
     <p class="autor">El Principito</p>
@@ -164,9 +264,9 @@
     <p id="mensaje44" class="mano" hidden>Y yo seguiré moviendo la silla hasta el día que estemos juntos.</p>
   </section>
 
-  <!-- CAPÍTULO VIII: LA CARTA -->
-  <section class="pantalla">
-    <p class="cap">Capítulo VIII</p>
+  <!-- CAPÍTULO XI: LA CARTA -->
+  <section class="pantalla" data-fase="noche">
+    <p class="cap">Capítulo XI</p>
     <h2>Una carta desde mi planeta</h2>
     <button id="sobre" class="sobre" aria-label="Abrir la carta"></button>
     <p id="pista-sobre" class="pista">Toca el sello para abrirla.</p>
@@ -178,21 +278,21 @@
   </section>
 
   <!-- FRASES PARA TI -->
-  <section class="pantalla">
+  <section class="pantalla" data-fase="noche">
     <p class="frase">Eres la forma más bonita que ha tenido la vida de enseñarme que vale la pena arriesgarme a amar.</p>
     <p class="frase">“Te quiero así como eres, con todo lo bueno que no ves, con todo lo malo que dices tener.”</p>
     <p class="autor">Mario Benedetti</p>
   </section>
 
-  <!-- CAPÍTULO IX: EL CORDERO -->
-  <section class="pantalla">
-    <p class="cap">Capítulo IX</p>
+  <!-- CAPÍTULO XII: EL CORDERO -->
+  <section class="pantalla" data-fase="noche">
+    <p class="cap">Capítulo XII</p>
     <h2>“Por favor... dibújame un cordero”</h2>
     <p>Henry, me encanta cómo dibujas. Si algún día quieres, dibújame algo y mándamelo. Lo guardaré junto a las flores amarillas.</p>
   </section>
 
   <!-- FINAL (de noche) -->
-  <section class="pantalla">
+  <section class="pantalla" data-fase="noche">
     <button class="pozo" data-n="4" style="right:9%;top:16%" aria-label="Un pozo escondido"><svg class="corazon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-4.6-9.3-9.1C1.1 8.6 3 5 6.4 5c2 0 3.3 1 5.6 3.4C14.3 6 15.6 5 17.6 5 21 5 22.9 8.6 21.3 11.9 19 16.4 12 21 12 21z"/></svg></button>
     <p class="frase">Quizás existan millones de planetas...</p>
     <p class="frase">millones de estrellas...</p>
@@ -203,5 +303,6 @@
 
 </main>
 <script src="script.js"></script>
+<script src="galeria.js"></script>
 </body>
 </html>
