@@ -1,0 +1,76 @@
+/* ===== cartas.css: carta nueva, cartas "Ábrela cuando..." y nota de Henry ===== */
+/* Va DESPUES de galeria.css en index.html. */
+
+/* Arreglo: colores de los planetitas (por si una coma suelta en galeria.css los anula) */
+.planetita.p-girasol{background:radial-gradient(circle at 32% 30%,#fbe38a,#e0a52e 70%)}
+.planetita.p-rosa{background:radial-gradient(circle at 32% 30%,#e67b84,#a82f3c 70%)}
+
+/* Cartas largas (se leen en el celular sin cortarse) */
+.carta.larga{
+  font-size:1.4rem;line-height:1.3;
+  overflow-wrap:anywhere;
+  width:100%;max-width:32rem;
+}
+.carta.larga p{max-width:none}
+
+/* Segundo sobre dentro del capítulo de la carta */
+.sobre-extra{
+  width:100%;
+  display:flex;flex-direction:column;align-items:center;gap:1rem;
+  margin-top:1.6rem;
+}
+
+/* Cartas para abrir cuando... */
+.cuando{
+  width:100%;max-width:26rem;
+  display:flex;flex-direction:column;gap:1rem;
+  margin-top:.6rem;
+}
+.cuando-item{display:flex;flex-direction:column;gap:.7rem}
+.cuando-boton{
+  font:inherit;
+  display:flex;align-items:center;gap:.9rem;
+  width:100%;text-align:left;
+  padding:.9rem 1rem;
+  background:#efdcb1;color:#3a2e25;
+  border:1px solid #b99a6a;border-radius:3px;
+  box-shadow:0 6px 16px rgba(0,0,0,.3);
+  cursor:pointer;
+}
+.cuando-boton:active{transform:translateY(2px);box-shadow:none}
+.cuando-boton .sello{
+  flex:none;
+  width:2.4rem;height:2.4rem;border-radius:50%;
+  background:var(--rosa) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23fff2e0' d='M12 20s-6.5-4.2-8.6-8.4C2 8.7 3.7 5.6 6.8 5.6c1.8 0 3 .9 5.2 3.1 2.2-2.2 3.4-3.1 5.2-3.1 3.1 0 4.8 3.1 3.4 6C18.5 15.8 12 20 12 20z'/></svg>") center/55% no-repeat;
+  box-shadow:0 2px 4px rgba(0,0,0,.35);
+  transition:opacity .4s;
+}
+.cuando-boton[aria-expanded="true"] .sello{opacity:.35}
+.cuando-boton span:last-child{font-family:"Caveat",cursive;font-size:1.45rem;line-height:1.15}
+
+/* Lo que Henry me dejó escrito (al final de la página) */
+.nota-henry{
+  position:relative;
+  width:100%;max-width:21rem;
+  margin-top:1.8rem;
+  background:var(--papel);color:#3a2e25;
+  border-radius:3px;
+  box-shadow:0 10px 26px rgba(0,0,0,.4);
+  padding:1.5rem 1.4rem 1.3rem;
+  transform:rotate(-1.2deg);
+}
+.nota-henry::before{
+  content:"";position:absolute;left:50%;top:-.8rem;margin-left:-2.2rem;
+  width:4.4rem;height:1.5rem;
+  background:rgba(224,122,134,.55);
+  transform:rotate(2deg);
+}
+.nota-henry .rotulo{margin-bottom:.5rem}
+.nota-henry .escrito{
+  font-family:"Caveat",cursive;font-weight:700;
+  font-size:clamp(1.8rem,7vw,2.3rem);line-height:1.1;
+}
+.nota-henry .firma{
+  font-family:"Caveat",cursive;font-size:1.6rem;
+  margin-top:.4rem;
+}
