@@ -10,6 +10,7 @@ reproductor.preload = "none";
 let filaActiva = null;
 let fondoSonaba = false;
 let cambiando = false;
+let hayVideo = false; // lo usa videos.js
 
 function formato(s) {
   s = Math.floor(s || 0);
@@ -25,7 +26,7 @@ function limpiarFila(fila) {
 }
 
 function volverAlFondo() {
-  if (fondoSonaba && reproductor.paused) {
+  if (fondoSonaba && reproductor.paused && !hayVideo) {
     fondoSonaba = false;
     musica.play().catch(() => {});
   }
