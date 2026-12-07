@@ -37,3 +37,22 @@ document.querySelectorAll(".cuando-boton").forEach((boton) => {
     }
   });
 });
+
+// ----- Frases destacadas: aparecen suavemente al llegar a ellas -----
+document.documentElement.classList.add("js");
+const destacadas = document.querySelectorAll(".destacada");
+if ("IntersectionObserver" in window) {
+  const vigilante = new IntersectionObserver(
+    (entradas) =>
+      entradas.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add("vista");
+          vigilante.unobserve(e.target);
+        }
+      }),
+    { rootMargin: "0px 0px -10% 0px" }
+  );
+  destacadas.forEach((d) => vigilante.observe(d));
+} else {
+  destacadas.forEach((d) => d.classList.add("vista"));
+}
