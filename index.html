@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nuestro pequeño universo</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f7ecd0">
+<meta property="og:title" content="Nuestro pequeño universo">
+<meta property="og:description" content="Un cuento para Henry.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23f7ecd0'/%3E%3Ccircle cx='32' cy='62' r='26' fill='%23d9a55a'/%3E%3Ccircle cx='32' cy='24' r='9' fill='%23c2404f'/%3E%3Ccircle cx='32' cy='24' r='4' fill='%239d2f3d'/%3E%3Cpath d='M32 33v14' stroke='%234f7a45' stroke-width='3' fill='none'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
@@ -12,6 +17,7 @@
 <link rel="stylesheet" href="cartas.css">
 <link rel="stylesheet" href="canciones.css">
 <link rel="stylesheet" href="videos.css">
+<link rel="stylesheet" href="extras.css">
 </head>
 <body>
 
@@ -82,6 +88,10 @@
       <li><b>7 de septiembre</b><span>Le pusimos nombre a lo que ya éramos: oficialmente, novios.</span></li>
       <li><b>21 de septiembre</b><span>Llegaron las flores amarillas.</span></li>
     </ol>
+    <div class="contadores">
+      <div class="contador-caja"><b id="dias-conocernos">0</b><span>días desde que nos conocimos</span></div>
+      <div class="contador-caja"><b id="dias-novios">0</b><span>días desde que somos novios</span></div>
+    </div>
     <p>Hay cosas que el corazón entiende antes que el calendario.</p>
     <p class="frase">“Lo esencial es invisible a los ojos.”</p>
     <p class="autor">El Principito</p>
@@ -365,7 +375,7 @@
   <section class="pantalla" data-fase="noche">
     <p class="cap">Capítulo XIII</p>
     <h2>Las canciones que me dedicaste</h2>
-    <p class="mano mensaje-canciones">Estas canciones que me las dedicaste son tan hermosas como tú.</p>
+    <p class="mano mensaje-canciones">Estas canciones son tan hermosas como tú, y como me las dedicaste. Cada vez que las escucho, me acuerdo de ti.</p>
     <p class="pista">Toca el botón para escuchar un pedacito de cada una. La música de fondo se pausa mientras suenan.</p>
     <div class="canciones" data-carpeta="musica/canciones/de-henry-" data-total="10"></div>
     <div class="voz">
@@ -471,6 +481,8 @@
       <p class="escrito">Y que me gusta que estés en mi vida.</p>
       <p class="firma">— Henry</p>
     </div>
+    <p class="mano firma-final">Con todo mi amor,<br>Marc</p>
+    <a id="responder" class="boton responder" target="_blank" rel="noopener" hidden>Cuéntame qué sentiste</a>
   </section>
 
 </main>
@@ -479,5 +491,6 @@
 <script src="cartas.js"></script>
 <script src="canciones.js"></script>
 <script src="videos.js"></script>
+<script src="extras.js"></script>
 </body>
 </html>
