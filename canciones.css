@@ -1,0 +1,66 @@
+/* ===== canciones.css: canciones dedicadas y mensaje de voz de Henry ===== */
+/* Va DESPUES de cartas.css en index.html. */
+
+.mensaje-canciones{
+  max-width:21rem;
+  font-size:1.65rem;
+}
+
+.canciones{
+  width:100%;max-width:26rem;
+  display:flex;flex-direction:column;gap:.7rem;
+  margin-top:.4rem;
+}
+.cancion{
+  display:flex;align-items:center;gap:.9rem;
+  padding:.65rem .9rem .65rem .65rem;
+  background:#efdcb1;color:#3a2e25;
+  border:1px solid #b99a6a;border-radius:3px;
+  box-shadow:0 5px 14px rgba(0,0,0,.28);
+  transition:background .3s,border-color .3s;
+}
+.cancion.activa{background:#fff2d4;border-color:var(--rosa)}
+.cancion-btn{
+  flex:none;
+  width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;padding:0;
+  background:var(--rosa);color:#fff8ec;
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;
+  box-shadow:0 2px 4px rgba(0,0,0,.3);
+}
+.cancion-btn:active{transform:scale(.94)}
+.cancion-btn svg{width:1.3rem;height:1.3rem;fill:currentColor}
+.cancion.sonando .cancion-btn{animation:late 1.6s ease-in-out infinite}
+@keyframes late{50%{transform:scale(1.08)}}
+
+.barra{
+  flex:1;
+  position:relative;
+  height:1.8rem;
+  cursor:pointer;
+}
+.barra::before{
+  content:"";position:absolute;left:0;right:0;top:50%;
+  height:.45rem;margin-top:-.225rem;border-radius:999px;
+  background:rgba(58,46,37,.22);
+}
+.barra i{
+  position:absolute;left:0;top:50%;
+  height:.45rem;margin-top:-.225rem;
+  width:0;border-radius:999px;
+  background:var(--rosa);
+}
+.tiempo{
+  flex:none;min-width:2.4rem;text-align:right;
+  font-size:.85rem;opacity:.75;
+  font-variant-numeric:tabular-nums;
+}
+
+/* El mensaje de voz de Henry */
+.voz{
+  width:100%;max-width:26rem;
+  margin-top:1.4rem;
+  display:flex;flex-direction:column;align-items:center;gap:.7rem;
+}
+.voz .canciones{margin-top:0}
