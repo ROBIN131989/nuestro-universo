@@ -87,3 +87,30 @@
   margin-top:1.4rem;
 }
 .responder[hidden]{display:none}
+
+/* ===== Ilustraciones del mundo del cuento ===== */
+.deco{
+  position:absolute;z-index:-1;pointer-events:none;
+  width:3.8rem;height:3.8rem;
+  color:#7a5530;opacity:.5;
+  fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;
+  animation:flota 7s ease-in-out infinite;
+}
+.pantalla[data-fase="noche"] .deco{color:#fff6dc;opacity:.6}
+.deco.grande{width:4.2rem;height:4.2rem}
+.deco .relleno{fill:currentColor;fill-opacity:.35}
+.deco .macizo{fill:currentColor;stroke:none}
+.deco .luz{fill:#f6c453;fill-opacity:.4;stroke:none}
+.deco.tl{top:.4rem;left:.9rem}
+.deco.tr{top:.4rem;right:.9rem}
+.deco.bl{bottom:.7rem;left:.9rem}
+.deco.br{bottom:.7rem;right:.9rem}
+.deco.tr+.deco{animation-delay:-3s}
+.brillo{
+  position:absolute;z-index:-1;pointer-events:none;
+  color:#b88a4a;fill:currentColor;stroke:none;
+  opacity:.5;animation:titila 3.4s ease-in-out infinite;
+}
+.pantalla[data-fase="noche"] .brillo{color:#fff6dc}
+@keyframes flota{50%{transform:translateY(-6px) rotate(2deg)}}
+@keyframes titila{50%{opacity:.12;transform:scale(.7)}}
