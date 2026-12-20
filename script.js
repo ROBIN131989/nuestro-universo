@@ -153,9 +153,16 @@ document.querySelectorAll(".pozo").forEach((b) => {
   b.addEventListener("click", () => {
     if (b.classList.contains("hallado")) return;
     b.classList.add("hallado");
-    mostrarNota(MENSAJES_POZOS[Number(b.dataset.n)], 6500);
     hallados++;
     actualizarChip();
+    const total = MENSAJES_POZOS.length;
+    let texto = MENSAJES_POZOS[Number(b.dataset.n)];
+    if (hallados === total) {
+      texto = MENSAJES_POZOS[total - 1]; // el de "los encontraste todos"
+    } else if (Number(b.dataset.n) === total - 1) {
+      texto = "Este pozo guarda algo especial... encuentra los demás y te lo digo.";
+    }
+    mostrarNota(texto, 6500);
   });
 });
 
